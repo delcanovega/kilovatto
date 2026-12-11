@@ -1,0 +1,14 @@
+# Private billing data
+/invoices/
+*.[pP][dD][fF]
+*.[cC][sS][vV]
+*.xlsx
+
+# Local development
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+.DS_Store
